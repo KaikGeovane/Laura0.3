@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poema para você ❤️</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(180deg, #ff9a9e, #fad0c4);
+            min-height: 100vh;
+            overflow-x: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* tela inicial */
+
+        #startScreen {
+            position: fixed;
+            inset: 0;
+            background: linear-gradient(180deg, #ff758c, #ff7eb3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+        }
+
+        .love-box {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        .botoes {
+            margin-top: 20px;
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        #simBtn,
+        #naoBtn {
+            padding: 12px 25px;
+            border: none;
+            border-radius: 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        #simBtn {
+            background: #ff4f7b;
+            color: white;
+        }
+
+        #naoBtn {
+            background: #444;
+            color: white;
+            position: relative;
+        }
+
+        /* poema */
+
+        .container {
+            max-width: 600px;
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+            z-index: 2;
+        }
+
+        h1 {
+            margin-bottom: 20px;
+            color: #ff4f7b;
+        }
+
+       .poema{
+    max-width: 700px;
+    margin: auto;
+    text-align: center;
+    font-size: 20px;
+    line-height: 1.9;
+    font-family: "Dancing Script", cursive;
+}
+
+.poema p{
+    margin-bottom: 30px;
+}
+
+        .voltar {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 10px 20px;
+            background: #ff5f8a;
+            color: white;
+            text-decoration: none;
+            border-radius: 20px;
+        }
+
+        /* corações */
+
+        .hearts-container {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .heart {
+            position: absolute;
+            bottom: -20px;
+            animation: subir 6s linear forwards;
+            color: red;
+        }
+
+        @keyframes subir {
+            0% {
+                transform: translateY(0) scale(1);
+                opacity: 1;
+            }
+
+            100% {
+                transform: translateY(-120vh) scale(1.5);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <audio id="bg-music" src="musicas/diexa.mp3" loop></audio>
+
+    <div id="startScreen">
+
+        <div class="love-box">
+            <h2>Você me ama? ❤️</h2>
+
+            <button id="simBtn">Sim ❤️</button>
+            <button id="naoBtn">Não 😡</button>
+
+        </div>
+
+    </div>
+
+    <div class="hearts-container"></div>
+
+    <div class="container">
+
+        <h1>Para você ❤️</h1>
+
+        <p class="poema">
+
+ De todos os encontros da minha vida,
+o mais bonito foi o que me levou até você.
+Entre tantos caminhos e histórias possíveis,
+foi o seu olhar que encontrou o meu.
+
+Você chegou de um jeito simples,
+sem fazer barulho,
+mas mudou tudo dentro de mim.
+Como uma flor que nasce silenciosa
+e transforma todo o jardim ao redor.
+
+Seu sorriso virou meu lugar favorito,
+sua voz virou minha paz,
+e seu abraço se tornou o único lugar
+onde meu coração realmente se sente em casa.
+
+Às vezes eu olho para você
+e parece que estou vivendo um sonho bonito demais
+para ser verdade.
+Então eu lembro que Deus escuta nossas orações
+e entendo que você foi
+uma das respostas mais lindas que já recebi.
+
+Existem bilhões de estrelas no céu,
+milhões de caminhos no mundo,
+mas de alguma forma
+foi o seu caminho que encontrou o meu.
+
+E desde então
+cada momento ao seu lado
+parece uma pequena vitória da vida,
+como se tudo estivesse finalmente
+no lugar certo.
+
+Nos seus olhos eu encontro calma,
+nos seus gestos eu encontro carinho,
+e no seu jeito eu encontro algo raro:
+verdade.
+
+É como se você fosse um espelho
+que reflete a melhor versão de mim.
+Quando estou com você
+eu não preciso fingir nada,
+porque você me entende
+de um jeito que ninguém nunca entendeu.
+
+E quanto mais o tempo passa
+mais eu percebo uma coisa simples:
+você merece tudo de mais bonito que existe.
+
+Merece amor,
+merece cuidado,
+merece alguém que olhe para você
+com a mesma admiração
+que eu sinto agora.
+
+Porque amar você
+não é apenas um sentimento bonito,
+é uma certeza.
+
+A certeza de que entre tantas pessoas no mundo
+foi você que ficou,
+foi você que conquistou meu coração
+sem precisar tentar.
+
+E se algum dia me perguntarem
+onde mora a felicidade,
+eu vou responder sem pensar:
+
+ela mora no brilho dos seus olhos,
+no seu sorriso,
+e na paz que eu sinto
+quando estou ao seu lado.
+
+Porque no final de tudo
+de todas as histórias possíveis
+a mais bonita foi essa:
+
+eu encontrei você,
+e você decidiu ficar.
+
+        <a class="voltar" href="index.html">Voltar</a>
+
+    </div>
+
+    <script>
+
+        /* botão começar */
+
+        document.addEventListener("DOMContentLoaded", () => {
+
+            const simBtn = document.getElementById("simBtn");
+            const naoBtn = document.getElementById("naoBtn");
+            const startScreen = document.getElementById("startScreen");
+            const music = document.getElementById("bg-music");
+
+            let tentativas = 0;
+
+
+            // BOTÃO SIM
+            if (simBtn) {
+                simBtn.addEventListener("click", () => {
+
+                    if (music) {
+                        music.play().catch(() => { });
+                    }
+
+                    if (startScreen) {
+                        startScreen.style.display = "none";
+                    }
+
+                });
+            }
+
+
+            // BOTÃO NÃO (troll)
+            function fugir() {
+
+                tentativas++;
+
+                const x = Math.random() * 300 - 150;
+                const y = Math.random() * 300 - 150;
+
+                naoBtn.style.transform = `translate(${x}px, ${y}px)`;
+
+                if (tentativas == 2) {
+                    naoBtn.style.transform += " scale(0.7)";
+                }
+
+                if (tentativas == 3) {
+                    naoBtn.innerText = "Resposta errada 👍";
+                }
+
+                if (tentativas == 4) {
+                    naoBtn.innerText = "Tente novamente 😭";
+                }
+
+                if (tentativas >= 5) {
+                    naoBtn.style.display = "none";
+                }
+            }
+
+
+            // PC
+            if (naoBtn) {
+                naoBtn.addEventListener("mouseover", fugir);
+
+                // celular
+                naoBtn.addEventListener("touchstart", fugir);
+            }
+
+        });
+
+        /* corações */
+
+        function criarCoracao() {
+
+            const container = document.querySelector(".hearts-container")
+
+            const heart = document.createElement("div")
+
+            heart.className = "heart"
+
+            heart.innerHTML = "🎀"
+
+            heart.style.left = Math.random() * 100 + "vw"
+
+            heart.style.fontSize = Math.random() * 20 + 10 + "px"
+
+            container.appendChild(heart)
+
+            setTimeout(() => {
+                heart.remove()
+            }, 6000)
+
+        }
+
+        setInterval(criarCoracao, 400)
+
+    </script>
+
+</body>
+
+</html>

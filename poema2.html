@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poema para você ❤️</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(180deg, #ff9a9e, #fad0c4);
+            min-height: 100vh;
+            overflow-x: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* tela inicial */
+
+        #startScreen {
+            position: fixed;
+            inset: 0;
+            background: linear-gradient(180deg, #ff758c, #ff7eb3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+        }
+
+        .love-box {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        .botoes {
+            margin-top: 20px;
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        #simBtn,
+        #naoBtn {
+            padding: 12px 25px;
+            border: none;
+            border-radius: 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        #simBtn {
+            background: #ff4f7b;
+            color: white;
+        }
+
+        #naoBtn {
+            background: #444;
+            color: white;
+            position: relative;
+        }
+
+        /* poema */
+
+        .container {
+            max-width: 600px;
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+            z-index: 2;
+        }
+
+        h1 {
+            margin-bottom: 20px;
+            color: #ff4f7b;
+        }
+
+       .poema{
+    max-width: 700px;
+    margin: auto;
+    text-align: center;
+    font-size: 20px;
+    line-height: 1.9;
+    font-family: "Dancing Script", cursive;
+}
+
+.poema p{
+    margin-bottom: 30px;
+}
+
+        .voltar {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 10px 20px;
+            background: #ff5f8a;
+            color: white;
+            text-decoration: none;
+            border-radius: 20px;
+        }
+
+        /* corações */
+
+        .hearts-container {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .heart {
+            position: absolute;
+            bottom: -20px;
+            animation: subir 6s linear forwards;
+            color: red;
+        }
+
+        @keyframes subir {
+            0% {
+                transform: translateY(0) scale(1);
+                opacity: 1;
+            }
+
+            100% {
+                transform: translateY(-120vh) scale(1.5);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <audio id="bg-music" src="musicas/mac miller.mp3" loop></audio>
+
+    <div id="startScreen">
+
+        <div class="love-box">
+            <h2>Você me ama? ❤️</h2>
+
+            <button id="simBtn">Sim ❤️</button>
+            <button id="naoBtn">Não 😡</button>
+
+        </div>
+
+    </div>
+
+    <div class="hearts-container"></div>
+
+    <div class="container">
+
+        <h1>Para você ❤️</h1>
+
+        <p class="poema">
+
+ Às vezes eu paro e penso
+em como tudo aconteceu tão de repente.
+Entre milhões de caminhos possíveis,
+foi o seu que encontrou o meu.
+
+E desde então,
+cada dia parece uma pequena vitória.
+Como se a vida estivesse dizendo
+que valeu a pena esperar.
+
+Você chegou e mudou o cenário,
+como o sol entrando pela janela
+depois de uma noite longa demais.
+
+E quando eu olho para você
+eu sinto uma calma estranha,
+como se finalmente
+tudo estivesse no lugar certo.
+
+Se alguém me perguntasse
+qual foi o momento em que eu percebi
+que a vida podia ser bonita assim,
+eu diria que foi quando você apareceu.
+
+Porque amar você
+é como chegar ao fim de uma longa jornada
+e perceber que o melhor destino
+sempre foi você.
+
+E no meio de tudo o que a vida ainda vai trazer,
+se existir uma vitória maior que qualquer outra,
+ela vai ser continuar ao seu lado
+todos os dias.
+
+        <a class="voltar" href="index.html">Voltar</a>
+
+    </div>
+
+    <script>
+
+        /* botão começar */
+
+        document.addEventListener("DOMContentLoaded", () => {
+
+            const simBtn = document.getElementById("simBtn");
+            const naoBtn = document.getElementById("naoBtn");
+            const startScreen = document.getElementById("startScreen");
+            const music = document.getElementById("bg-music");
+
+            let tentativas = 0;
+
+
+            // BOTÃO SIM
+            if (simBtn) {
+                simBtn.addEventListener("click", () => {
+
+                    if (music) {
+                        music.play().catch(() => { });
+                    }
+
+                    if (startScreen) {
+                        startScreen.style.display = "none";
+                    }
+
+                });
+            }
+
+
+            // BOTÃO NÃO (troll)
+            function fugir() {
+
+                tentativas++;
+
+                const x = Math.random() * 300 - 150;
+                const y = Math.random() * 300 - 150;
+
+                naoBtn.style.transform = `translate(${x}px, ${y}px)`;
+
+                if (tentativas == 2) {
+                    naoBtn.style.transform += " scale(0.7)";
+                }
+
+                if (tentativas == 3) {
+                    naoBtn.innerText = "Resposta errada 👍";
+                }
+
+                if (tentativas == 4) {
+                    naoBtn.innerText = "Tente novamente 😭";
+                }
+
+                if (tentativas >= 5) {
+                    naoBtn.style.display = "none";
+                }
+            }
+
+
+            // PC
+            if (naoBtn) {
+                naoBtn.addEventListener("mouseover", fugir);
+
+                // celular
+                naoBtn.addEventListener("touchstart", fugir);
+            }
+
+        });
+
+        /* corações */
+
+        function criarCoracao() {
+
+            const container = document.querySelector(".hearts-container")
+
+            const heart = document.createElement("div")
+
+            heart.className = "heart"
+
+            heart.innerHTML = "💗"
+
+            heart.style.left = Math.random() * 100 + "vw"
+
+            heart.style.fontSize = Math.random() * 20 + 10 + "px"
+
+            container.appendChild(heart)
+
+            setTimeout(() => {
+                heart.remove()
+            }, 6000)
+
+        }
+
+        setInterval(criarCoracao, 400)
+
+    </script>
+
+</body>
+
+</html>

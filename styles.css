@@ -204,3 +204,153 @@ opacity:0;
 }
 }
 
+
+
+/* ===== TELAS GRANDES (PC grande) ===== */
+@media (min-width: 1600px){
+
+.hero-text h1{
+font-size:4rem;
+}
+
+.hero-text p{
+font-size:1.8rem;
+}
+
+.photo-gallery{
+grid-template-columns: repeat(4,1fr);
+max-width:1400px;
+margin:auto;
+}
+
+.letter{
+max-width:900px;
+font-size:2.4rem;
+}
+
+section{
+padding:5rem 3rem;
+}
+
+}
+
+
+/* ===== LAPTOP GRANDE ===== */
+@media (max-width: 1400px){
+
+.photo-gallery{
+grid-template-columns: repeat(3,1fr);
+}
+
+.hero-text h1{
+font-size:3.2rem;
+}
+
+.hero-text p{
+font-size:1.4rem;
+}
+
+}
+
+
+/* ===== LAPTOP MÉDIO ===== */
+@media (max-width: 1100px){
+
+.photo-gallery{
+grid-template-columns: repeat(2,1fr);
+}
+
+.hero-text h1{
+font-size:2.8rem;
+}
+
+.hero-text p{
+font-size:1.3rem;
+}
+
+.letter{
+font-size:2rem;
+padding:1.5rem;
+}
+
+section{
+padding:3rem 1.5rem;
+}
+
+}
+
+
+/* ===== TABLET ===== */
+@media (max-width: 768px){
+
+.hero-text h1{
+font-size:2.3rem;
+}
+
+.hero-text p{
+font-size:1.1rem;
+}
+
+.countdown{
+flex-wrap:wrap;
+gap:1rem;
+}
+
+.time-unit span{
+font-size:2.2rem;
+}
+
+.photo-gallery{
+grid-template-columns:1fr;
+}
+
+.letter{
+font-size:1.7rem;
+text-align:center;
+}
+
+}
+
+
+/* ===== MOBILE ===== */
+@media (max-width: 480px){
+
+.hero-text h1{
+font-size:1.9rem;
+}
+
+.hero-text p{
+font-size:1rem;
+}
+
+.time-unit{
+padding:0.7rem 1rem;
+}
+
+.time-unit span{
+font-size:1.8rem;
+}
+
+.letter{
+font-size:1.4rem;
+padding:1rem;
+}
+
+section{
+padding:2rem 1rem;
+}
+
+}
+
+
+/* ===== EVITA CORTE NA TELA ===== */
+
+html,body{
+max-width:100%;
+overflow-x:hidden;
+}
+
+img{
+max-width:100%;
+height:auto;
+}
